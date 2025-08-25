@@ -1,0 +1,41 @@
+.location-picker {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.location-picker input {
+    padding: 8px;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s;
+    background-color: white;
+    flex: 1;
+    flex-grow: 1;
+    caret-color: #1976d2;
+}
+
+.location-picker input:focus {
+    border-color: #1976d2;
+    outline: none;
+    caret-color: #1976d2;
+}
+
+.location-picker button {
+    background: #1976d2;
+    color: white;
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.location-picker button:hover {
+    background: #1565c0;
+}

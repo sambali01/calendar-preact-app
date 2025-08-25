@@ -1,0 +1,115 @@
+.activity-details {
+    align-self: center;
+    padding: 16px;
+    background-color: #ffffff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 32px;
+    font-family: "Roboto", sans-serif;
+    color: #333;
+
+    .activity-details-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 16px;
+
+        .back-button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 50%;
+            transition: background 0.2s ease;
+
+            &:hover {
+                background: rgba(0, 0, 0, 0.05);
+            }
+
+            .icon {
+                font-size: 1.5rem;
+                color: #666;
+            }
+        }
+
+        .activity-title {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: #333;
+            flex-grow: 1;
+            text-align: center;
+        }
+
+        .action-buttons {
+            display: flex;
+
+            button {
+                background: none;
+                border: none;
+                cursor: pointer;
+                padding: 8px;
+                border-radius: 50%;
+                transition: background 0.2s ease;
+
+                &:hover {
+                    background: rgba(0, 0, 0, 0.05);
+                }
+
+                .icon {
+                    font-size: 1.5rem;
+                }
+            }
+
+            .edit-button .icon {
+                color: #1976d2;
+            }
+
+            .delete-button .icon {
+                color: #d32f2f;
+            }
+        }
+    }
+
+    .activity-info {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .activity-time,
+        .activity-location,
+        .activity-description {
+            display: flex;
+            align-items: center;
+            font-size: 1rem;
+            color: #555;
+
+            .icon {
+                margin-right: 8px;
+                width: 20px;
+                flex-shrink: 0;
+                font-size: 1.2rem;
+                color: #1976d2;
+            }
+
+            span {
+                margin: 0;
+                flex-grow: 1;
+                word-wrap: break-word;
+                font-size: 0.95rem;
+                color: #666;
+            }
+        }
+
+        .activity-location button {
+            background: #1976d2;
+            color: white;
+            padding: 8px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+    }
+}

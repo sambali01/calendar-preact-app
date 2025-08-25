@@ -1,0 +1,59 @@
+.agenda-activity-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.agenda-activity-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.activity-title {
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 1rem;
+    color: #555;
+}
+
+.activity-time,
+.activity-location,
+.activity-description {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.agenda-icon {
+    font-size: 1.2rem;
+    color: #1976d2;
+    flex-shrink: 0;
+    width: 20px;
+    text-align: center;
+}
+
+.activity-description p {
+    margin: 0;
+    word-wrap: break-word;
+    flex-grow: 1;
+    font-size: 0.95rem;
+    color: #666;
+}
